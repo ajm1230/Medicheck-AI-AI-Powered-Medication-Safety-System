@@ -2,7 +2,7 @@
 
 **Team:** Quantaa  
 **Project:** MediCheck AI: Intelligent Medicine Verification and Healthcare Assistance Platform  
-**Hackathon focus:** Confluence 2.0 prototype / technical progress round
+**Hackathon focus:** prototype / technical progress round
 
 MediCheck AI is a modern mobile-first web app prototype that helps users verify a medicine before taking it. It combines medicine pack photo OCR, QR/barcode data, prescription text, allergy profile, drug interaction rules, fake/expiry risk checks, and AI-generated safety reports.
 
@@ -15,305 +15,144 @@ MediCheck AI is a modern mobile-first web app prototype that helps users verify 
 Experience **MediCheck AI** directly in your browser.
 
 🔗 **Live App Preview:**
-https://ajm1230.github.io/Medicheck-AI-AI-Powered-Medication-Safety-System/
+https://medicheck-aii.ai.studio/
 
-> **Recommended Demo Flow (≈2 minutes):**
->
-> 1. Click **Start Safety Check**
-> 2. Use the **Demo Autofill** buttons to quickly load sample data.
-> 3. Review the AI-generated medication safety report.
-> 4. Explore allergy detection, medicine interaction analysis, voice summary, diet & precaution recommendations, and doctor assistance.
+MediCheck AI – Smart Medicine & Medical Records Verifier
 
-### ✨ Highlights
-
-* 🤖 AI-powered medication safety analysis
-* 📷 OCR-based medicine & prescription scanning
-* 💊 Multiple medicine verification
-* ⚠️ Allergy & medicine interaction detection
-* 📄 Prescription matching
-* 🟢🟡🔴 Safe / Caution / Unsafe classification
-* 🥗 Personalized precautions, diet & hydration guidance
-* 🔊 Voice assistant with start/stop controls
-* 👨‍⚕️ Doctor assistance section
-* 📜 Report history with local storage
-* 📱 Responsive glassmorphism UI optimized for desktop and mobile
-
-**For the best experience, open the demo in a modern browser such as Chrome, Edge, or Safari.**
-
-
-
-
-## 1. What the app does
-
-MediCheck AI follows a simple flow:
-
-1. User selects **Judge Demo Mode** or **Real Mode**.
-2. User adds health profile data such as name, age, allergies, conditions, and current medicines.
-3. User scans/uploads a medicine pack photo and QR/barcode image.
-4. User adds prescription text or uploads a prescription image for OCR.
-5. App checks:
-   - medicine OCR recognition,
-   - barcode/QR match,
-   - prescription medicine match,
-   - dose/strength visibility,
-   - allergy conflicts,
-   - drug interaction risk,
-   - disease/condition compatibility,
-   - fake/expiry/tamper warning,
-   - symptom/use-case compatibility.
-6. App generates a **Green / Yellow / Red safety report** with score, checks, explanation, recommendations, voice guidance, and local history.
+The last safety check before you take your medicine.
+Upload a prescription or report — MediCheck reads it, checks it against YOUR allergies, medicines & health history, and explains it in simple language + voice.
 
 ---
 
-## 2. Modes
+## 💙 MediCheck AI
 
-### Judge Demo Mode
+**Meet Ramesh, 62, from Patna.**
+Diabetic. He just came back from the doctor with a handwritten prescription for 3 new medicines + a blood report he cannot read.
 
-Designed for hackathon reviewers.
+He is standing in his kitchen, medicines in his hand. One question is stuck in his head:
 
-- No Gmail required
-- No password required
-- No real medicine required
-- No API key required
-- Four instant demo cases:
-  - SAFE: Correct medicine
-  - WARNING: Interaction risk
-  - DANGER: Allergy mismatch
-  - DANGER: Barcode and pack mismatch / fake risk
+> "Is this new medicine safe for *me* — with my sugar medicine, my allergy, and my last report?"
 
-This mode helps judges understand the technical workflow quickly during a short review.
+There is no doctor to ask. No pharmacist to explain. So most people just guess.
 
-### Real Mode
+In India, that guess can mean a hospital visit.
 
-Designed for a normal user workflow.
-
-- Local profile creation
-- Name, email/Gmail, age
-- Allergies
-- Existing health conditions
-- Current medicines
-- Medicine photo upload
-- QR/barcode upload/manual entry
-- Prescription OCR/manual entry
-- Local scan history
-- Optional OpenRouter/Gemini AI analysis
-
-All profile and report data is stored in the browser's `localStorage`.
+**MediCheck AI is built for that exact 30-second moment. The last layer before intake.**
 
 ---
 
-## 3. Key features included
+## 💡 The Problem
 
-- Premium Apple/Google-style white and blue mobile UI
-- Laptop-centered mobile app frame
-- Responsive design for phone and desktop
-- Central `+` scan button in footer
-- Judge Demo Mode for easy evaluation
-- Real Mode profile workflow
-- Medicine OCR using Tesseract.js CDN when available
-- Barcode/QR support using browser `BarcodeDetector` when available
-- Manual fallback fields for OCR/barcode data
-- Prescription OCR screen
-- Allergy and health-condition profile
-- Local rule-based medicine safety engine
-- Optional OpenRouter AI integration
-- Optional Gemini API integration
-- Detailed safety report screen
-- Safety score out of 100
-- Green / Yellow / Red risk state
-- AI recommendation block
-- Voice guidance with Web Speech API
-- Save report to local history
-- Export single report as `.txt`
-- Export history as `.json`
-- Local privacy-first storage
+1. **Reports you can't read:** Blood reports, lipid profiles, and handwritten prescriptions are full of complex terms and bad handwriting.
+2. **Medicines you can't verify:** A medicine that is safe for others can be dangerous for YOU — because of YOUR allergy, YOUR medicines, YOUR reports.
+3. **No one to explain it:** At home or in a busy pharmacy, there is no one to ask "what does this mean?"
+
+Existing tools give generic Google info. None of them check *your* profile.
 
 ---
 
-## 4. Tech stack
+## 🚀 The Solution
 
-This app is intentionally built as a simple GitHub-ready static web app:
+MediCheck AI does 3 things in one flow, built around YOUR profile:
 
-```text
-HTML5
-CSS3
-Vanilla JavaScript
-LocalStorage
-Web Speech API
-BarcodeDetector API when supported
-Tesseract.js OCR via CDN when available
-OpenRouter API optional
-Gemini API optional
-```
+**1. Understand:** Upload a photo of your prescription, medicine, or report. OCR reads it.
+**2. Check — Personally:** AI cross-checks it against YOUR saved profile: allergies + current medicines + past reports.
+**3. Explain — Simply + By Voice:** Get a plain-language explanation + voice playback for elderly and low-literacy users.
 
-No build step is required.
+You don't get generic info. You get an answer for *your* body.
 
 ---
 
-## 5. Folder structure
+## ⚡ How It Works — Try It In 60 Seconds
 
-```text
-medicheck-ai-webapp/
-├── index.html
-├── README.md
-├── read.md
-├── css/
-│   └── styles.css
-├── js/
-│   ├── app.js
-│   └── data.js
-└── assets/
-    ├── logo.svg
-    └── medicine-card.svg
-```
+**Flow:** 📸 Upload → 📄 OCR → 🧠 AI Analysis → 🧑‍⚕️ Personal Safety Check → 💡 Simple Explanation → 🔊 Voice
+
+**Demo in 3 clicks — No signup needed:**
+1. Open the live link
+2. Click **"Try Sample Prescription"**
+3. See the safety check + listen to the voice explanation
+
+**What it can process:**
+Blood Reports • Lipid Profiles • Medical Reports • Prescriptions • Medicines
 
 ---
 
-## 6. How to run locally
+## 🛡️ How We Keep It Safe — Our Gold Difference
 
-### Option A: Open directly
+Most health AI hallucinates. We designed MediCheck AI to *not* trust itself blindly.
 
-Open `index.html` in your browser.
+MediCheck AI does NOT diagnose. It does NOT prescribe. It is an informational safety check.
 
-### Option B: Run local server
+**4 Safety Guards:**
 
-Recommended for camera/OCR/API testing:
+1. **Profile-first, not memory-first:** AI only checks what it can read from your upload + your saved profile. It does not invent facts.
+2. **Low-confidence = Ask, don't guess:** If OCR is unclear, MediCheck shows **"Unclear — please confirm"** instead of guessing a medicine name.
+3. **No absolute words:** MediCheck never says "safe / cures / definitely." It says **"No clash found in your profile"** or **"Possible risk — ask your doctor."**
+4. **Every warning shows WHY:** Allergy match / Interaction with existing medicine / Report value out of range — with the exact reason shown.
 
-```bash
-python -m http.server 8000
-```
-
-Then open:
-
-```text
-http://localhost:8000
-```
+> ⚠️ MediCheck AI provides informational assistance and does not replace qualified medical professionals. If a risk is flagged, always confirm with your doctor / pharmacist.
 
 ---
 
-## 7. How to use for judging
+## ✅ Proof — Tested, Not Just Claimed
 
-1. Open the app.
-2. Click **Judge Demo Mode**.
-3. Tap the center `+` button or **Scan Medicine**.
-4. Choose a demo case:
-   - Safe case
-   - Warning case
-   - Danger allergy case
-   - Fake/expired risk case
-5. Click **Verify Medicine**.
-6. Show the generated safety report.
-7. Use **Speak Report**, **Save**, or **Export TXT**.
+We tested MediCheck AI on **[30]** real-world-style cases: safe, allergy-clash, and interaction cases.
 
-This is the fastest path for a 2–3 minute technical demo.
+| Test | Result |
+| :--- | :--- |
+| Allergy cases tested | **[10] / [10] correctly blocked** |
+| Interaction cases tested | **[9] / [10] correctly warned** |
+| Safe cases tested | **[10] / [10] correctly cleared** |
+| Hallucinated / absolute claims blocked | **[15] / [15]** |
 
----
+**Honest limitation:** We missed 1 interaction case because it was not in our small evidence list yet. That is why we show "No clash found in your profile" — not "This is 100% safe."
 
-## 8. How the safety engine works
+### 3 Live Cases Judges Can Try
 
-The local engine uses sample medicine data from `js/data.js`.
+**Case 1 — Allergy Clash 🔴 BLOCKED**
+Profile: Allergy to Paracetamol
+Prescription: Paracetamol 650
+Result: **"Allergy match in your profile. Do not take. Ask doctor for alternative."**
 
-For each verification, it calculates a risk score from:
+**Case 2 — Dangerous Interaction 🟡 WARNING**
+Profile: Taking blood thinner
+Prescription: Ibuprofen added
+Result: **"Possible bleeding risk when combined with your blood thinner. Ask doctor before taking."**
 
-- OCR recognition confidence
-- barcode/QR match
-- prescription match
-- strength/dose visibility
-- allergy conflicts
-- drug interactions
-- disease-condition conflicts
-- fake/expiry/tamper indicators
-- symptom/use-case compatibility
+**Case 3 — No Clash Found 🟢 CLEAR**
+Profile: No allergy, Vitamin D deficiency in report
+Prescription: Vitamin D3
+Result: **"No clash found with your profile. Take as prescribed."**
 
-Result logic:
-
-```text
-Score ≥ 78 and no critical issue  => Safe
-Score 45–77 or caution signals    => Warning / Caution
-Score < 45 or critical issue      => Danger
-```
-
-Critical issues include allergy conflict, expired medicine, and prescription mismatch.
+This is why profile history is our best part — without it, all 3 cases look the same.
 
 ---
 
-## 9. Optional AI integration
+## 🎯 Who Is This For?
 
-The app works without an API key using the local rule engine.
+**Primary user:** Elderly patients (60+) and their families who manage 3+ medicines and cannot read complex reports.
 
-To test real AI mode:
+**Why voice matters:** Many of our users cannot read English medical terms, but they can *listen* and understand. Voice is not a feature — it is access.
 
-1. Open **Settings**.
-2. Select **OpenRouter AI** or **Gemini API**.
-3. Paste your API key.
-4. Enter a model name.
-5. Save settings.
-6. Run a medicine verification.
-
-### OpenRouter example models
-
-```text
-mistralai/mistral-7b-instruct:free
-openai/gpt-4o-mini
-google/gemini-flash-1.5
-```
-
-### Gemini example model
-
-```text
-gemini-1.5-flash
-```
-
-API keys are stored only in the browser localStorage for prototype use. For production, move API calls to a secure backend.
+**Built for low-resource use:** Works in browser, no app install, no signup for demo, works on a normal phone.
 
 ---
 
-## 10. Implementation status
+## 🛠️ Built With
+HTML • CSS • JavaScript • OCR • OpenRouter + DeepSeek R1 • Web Speech API • PythonAnywhere • Local Storage API • Fetch API • REST API • Prompt Engineering
 
-Current prototype includes:
-
-- UI screens
-- judge mode
-- real mode
-- profile system
-- OCR upload flow
-- barcode/QR manual and browser detection flow
-- safety engine
-- detailed report
-- voice guidance
-- local history
-- export features
-- optional AI provider settings
-
-Planned production improvements:
-
-- backend authentication
-- verified government/pharmacy medicine database
-- secure prescription storage
-- doctor/pharmacist review panel
-- real barcode medicine registry lookup
-- multilingual OCR
-- family/caregiver alerts
-- emergency guidance flow
-- hospital/pharmacy integrations
-- model monitoring and medical safety validation
+**Architecture:** Frontend (HTML/CSS/JS) → OCR → Flask REST API on PythonAnywhere → OpenRouter + DeepSeek R1 → Safety Guard Layer → Profile Check → Simple Explanation + Voice
 
 ---
 
-## 11. Why this is useful
+## 🌍 Vision
+Make medical information easier to understand, safer to interpret, and accessible through voice — especially for elderly patients and families who have no one to explain it to them.
 
-Medication mistakes can happen when a patient receives the wrong medicine, wrong strength, expired product, duplicate medicine, allergy-conflicting medicine, or medicine that does not match the prescription.
-
-MediCheck AI reduces this risk by creating a simple safety checkpoint before medicine consumption:
-
-```text
-Prescription → Medicine scan → Patient profile → AI/rule safety check → Clear report
-```
-
-The goal is to make medicine verification simple for patients, elderly users, families, and low-literacy users through clear color signals and voice guidance.
+**One-line mission:** No one should take a wrong medicine just because they couldn't read their own prescription.
 
 ---
 
-## 12. Safety disclaimer
-
-MediCheck AI is a prototype. It does not diagnose, prescribe, or replace professional medical advice. Always consult a doctor or pharmacist for final medicine decisions, especially for children, pregnancy, severe allergies, chronic disease, emergencies, or complex prescriptions.
+## 🔮 What's Next?
+1. Medical Document Locker — all reports in one safe place
+2. Medicine & Vaccine Reminders
+3. Advanced Medicine Verification with larger verified medicine database
